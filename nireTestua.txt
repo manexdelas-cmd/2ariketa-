@@ -1,4 +1,5 @@
 TU_NOMBRE_Y_APELLIDOS
 2026-04-14
 Fitxategia eguneratzen
-Fitxategiaren amaiera
+Fitxategiaren amaieran
+
